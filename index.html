@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Swarno! ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;700&family=Cinzel:wght@400;700&family=Parisienne&family=Cormorant+Garamond:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #1a0b0b, #2c0b0e, #3d0b14);
+            color: #f8e9e9;
+            overflow-x: hidden;
+            min-height: 100vh;
+            padding: 0;
+            line-height: 1.8;
+        }
+        
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Premium Burgundy Header */
+        .premium-header {
+            text-align: center;
+            margin: 30px 0 50px;
+            position: relative;
+        }
+        
+        .burgundy-title {
+            font-family: 'Cinzel', serif;
+            font-size: 3.8rem;
+            background: linear-gradient(to right, #d4a76a, #ffd8a6, #d4a76a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            text-shadow: 0 0 30px rgba(212, 167, 106, 0.3);
+            letter-spacing: 2px;
+            position: relative;
+        }
+        
+        .burgundy-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #d4a76a, #800020, #d4a76a, transparent);
+        }
+        
+        .burgundy-subtitle {
+            font-family: 'Parisienne', cursive;
+            font-size: 2.2rem;
+            color: #d4a76a;
+            margin: 20px 0;
+            font-weight: 400;
+            text-shadow: 0 0 15px rgba(128, 0, 32, 0.7);
+        }
+        
+        /* Reveal Button - Burgundy Premium */
+        .reveal-btn-container {
+            text-align: center;
+            margin: 40px 0 60px;
+        }
+        
+        .premium-btn {
+            background: linear-gradient(145deg, #800020, #a52a2a, #800020);
+            color: #ffd8a6;
+            border: 2px solid #d4a76a;
+            padding: 20px 45px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(128, 0, 32, 0.5);
+            transition: all 0.5s ease;
+            font-family: 'Cinzel', serif;
+            letter-spacing: 1.5px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .premium-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+        
+        .premium-btn:hover::before {
+            left: 100%;
+        }
+        
+        .premium-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(128, 0, 32, 0.7);
+            background: linear-gradient(145deg, #a52a2a, #800020, #a52a2a);
+        }
+        
+        /* Photo Gallery - One after another with perfect spacing */
+        .photo-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-bottom: 60px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1.2s ease;
+        }
+        
+        .photo-gallery.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .photo-frame {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            position: relative;
+            transition: all 0.6s ease;
+            border: 2px solid rgba(128, 0, 32, 0.5);
+            background: rgba(43, 11, 18, 0.8);
+            backdrop-filter: blur(5px);
+        }
+        
+        .photo-frame:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.6);
+            border-color: rgba(212, 167, 106, 0.6);
+        }
+        
+        .photo-container {
+            width: 100%;
+            overflow: hidden;
+        }
+        
+        .photo-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.8s ease;
+        }
+        
+        .photo-frame:hover .photo-container img {
+            transform: scale(1.03);
+        }
+        
+        /* Custom Text Area - No Edit Button */
+        .custom-text-area {
+            padding: 25px;
+            background: linear-gradient(to bottom, rgba(128, 0, 32, 0.3), rgba(43, 11, 18, 0.9));
+            border-top: 1px solid rgba(212, 167, 106, 0.3);
+        }
+        
+        .custom-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            color: #ffd8a6;
+            line-height: 1.7;
+            margin-bottom: 15px;
+            font-style: italic;
+            text-align: center;
+            min-height: 80px;
+            padding: 15px;
+            background: rgba(43, 11, 18, 0.5);
+            border-radius: 8px;
+            border: 1px solid rgba(212, 167, 106, 0.2);
+        }
+        
+        /* Poem Quote */
+        .poem-quote {
+            font-family: 'Parisienne', cursive;
+            font-size: 1.8rem;
+            color: #d4a76a;
+            line-height: 1.6;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(212, 167, 106, 0.2);
+            text-align: center;
+            font-style: italic;
+            text-shadow: 0 0 10px rgba(212, 167, 106, 0.3);
+        }
+        
+        .quote-author {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: #d4a76a;
+            letter-spacing: 1px;
+            opacity: 0.8;
+            text-align: right;
+            margin-top: 10px;
+        }
+        
+        /* Love Message Section - Centered */
+        .love-message {
+            background: linear-gradient(145deg, rgba(43, 11, 18, 0.9), rgba(60, 11, 22, 0.95));
+            border-radius: 25px;
+            padding: 40px 35px;
+            margin: 0 auto 50px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+            border: 2px solid rgba(128, 0, 32, 0.5);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1.2s ease 0.3s;
+            position: relative;
+            overflow: hidden;
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        .love-message::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #800020, #d4a76a, #800020, transparent);
+        }
+        
+        .love-message.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .message-title {
+            font-family: 'Cinzel', serif;
+            font-size: 2.8rem;
+            background: linear-gradient(to right, #d4a76a, #ffd8a6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+            text-align: center;
+            text-shadow: 0 0 20px rgba(212, 167, 106, 0.2);
+            letter-spacing: 1.5px;
+        }
+        
+        .message-text {
+            font-size: 1.3rem;
+            color: #f8e9e9;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: center;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .message-text p {
+            margin-bottom: 20px;
+        }
+        
+        .burgundy-heart {
+            color: #800020;
+            display: inline-block;
+            animation: burgundyHeartbeat 1.5s infinite;
+            text-shadow: 0 0 15px rgba(128, 0, 32, 0.7);
+        }
+        
+        @keyframes burgundyHeartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        
+        /* Rik Signature Section - Burgundy Premium */
+        .rik-signature-section {
+            background: linear-gradient(135deg, rgba(60, 11, 22, 0.95), rgba(43, 11, 18, 0.98));
+            border-radius: 25px;
+            padding: 50px 35px;
+            margin: 0 auto 50px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+            border: 2px solid rgba(128, 0, 32, 0.5);
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1.2s ease 0.6s;
+            overflow: hidden;
+            max-width: 800px;
+        }
+        
+        .rik-signature-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(128,0,32,0.08)"/></svg>');
+            background-size: cover;
+        }
+        
+        .rik-signature-section.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .rik-title {
+            font-family: 'Cinzel', serif;
+            font-size: 3.2rem;
+            background: linear-gradient(to right, #800020, #d4a76a, #800020);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 25px;
+            text-align: center;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .rik-poem {
+            font-family: 'Parisienne', cursive;
+            font-size: 2.2rem;
+            color: #d4a76a;
+            line-height: 1.7;
+            text-align: center;
+            margin: 30px 0;
+            font-style: italic;
+            position: relative;
+            z-index: 2;
+            text-shadow: 0 0 15px rgba(212, 167, 106, 0.3);
+        }
+        
+        .rik-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            color: #ffd8a6;
+            text-align: center;
+            margin-top: 40px;
+            position: relative;
+            z-index: 2;
+            text-shadow: 0 0 25px rgba(255, 216, 166, 0.5);
+            animation: signatureGlow 3s ease-in-out infinite;
+        }
+        
+        @keyframes signatureGlow {
+            0%, 100% { 
+                text-shadow: 0 0 25px rgba(255, 216, 166, 0.5);
+            }
+            50% { 
+                text-shadow: 0 0 40px rgba(255, 216, 166, 0.8), 0 0 60px rgba(255, 216, 166, 0.6);
+            }
+        }
+        
+        .rik-hearts {
+            font-size: 2.8rem;
+            text-align: center;
+            margin: 30px 0;
+            color: #800020;
+            position: relative;
+            z-index: 2;
+            animation: floatHearts 4s ease-in-out infinite;
+        }
+        
+        @keyframes floatHearts {
+            0%, 100% { 
+                transform: translateY(0);
+                letter-spacing: 8px;
+            }
+            50% { 
+                transform: translateY(-10px);
+                letter-spacing: 15px;
+            }
+        }
+        
+        /* Floating Elements - Burgundy Premium */
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .floating-burgundy {
+            position: absolute;
+            color: #800020;
+            font-size: 24px;
+            opacity: 0;
+            text-shadow: 0 0 15px rgba(128, 0, 32, 0.7);
+            animation: floatBurgundy 10s linear infinite;
+        }
+        
+        @keyframes floatBurgundy {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.8);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg) scale(1.1);
+                opacity: 0;
+            }
+        }
+        
+        /* Footer */
+        .premium-footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #d4a76a;
+            font-size: 1.3rem;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1.2s ease 0.9s;
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .premium-footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #800020, #d4a76a, #800020, transparent);
+        }
+        
+        .premium-footer.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .footer-text {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            color: #ffd8a6;
+        }
+        
+        /* Hidden Audio Player */
+        .audio-player {
+            display: none;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .burgundy-title {
+                font-size: 3rem;
+            }
+            
+            .burgundy-subtitle {
+                font-size: 1.8rem;
+            }
+            
+            .premium-btn {
+                padding: 18px 35px;
+                font-size: 1.3rem;
+            }
+            
+            .photo-gallery {
+                gap: 35px;
+            }
+            
+            .custom-text {
+                font-size: 1.3rem;
+                min-height: 70px;
+                padding: 12px;
+            }
+            
+            .poem-quote {
+                font-size: 1.6rem;
+            }
+            
+            .message-title {
+                font-size: 2.3rem;
+            }
+            
+            .message-text {
+                font-size: 1.2rem;
+            }
+            
+            .rik-title {
+                font-size: 2.5rem;
+            }
+            
+            .rik-poem {
+                font-size: 1.9rem;
+            }
+            
+            .rik-name {
+                font-size: 3.8rem;
+            }
+            
+            .rik-hearts {
+                font-size: 2.3rem;
+            }
+            
+            .love-message, .rik-signature-section, .premium-footer {
+                margin-left: 0;
+                margin-right: 0;
+                max-width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .burgundy-title {
+                font-size: 2.5rem;
+            }
+            
+            .burgundy-subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .premium-btn {
+                padding: 16px 30px;
+                font-size: 1.2rem;
+            }
+            
+            .photo-gallery {
+                gap: 30px;
+            }
+            
+            .custom-text-area {
+                padding: 20px;
+            }
+            
+            .custom-text {
+                font-size: 1.2rem;
+                min-height: 60px;
+                padding: 10px;
+            }
+            
+            .poem-quote {
+                font-size: 1.4rem;
+            }
+            
+            .love-message, .rik-signature-section {
+                padding: 30px 20px;
+            }
+            
+            .message-title {
+                font-size: 2rem;
+            }
+            
+            .message-text {
+                font-size: 1.1rem;
+            }
+            
+            .rik-title {
+                font-size: 2rem;
+            }
+            
+            .rik-poem {
+                font-size: 1.6rem;
+            }
+            
+            .rik-name {
+                font-size: 3rem;
+            }
+            
+            .rik-hearts {
+                font-size: 1.8rem;
+            }
+            
+            .footer-text {
+                font-size: 1.1rem;
+            }
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(43, 11, 18, 0.8);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, #800020, #d4a76a);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(to bottom, #d4a76a, #800020);
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-elements" id="floatingElements"></div>
+    
+    <!-- Hidden Audio for Happy Birthday Song -->
+    <audio id="birthdayAudio" class="audio-player" preload="auto">
+        <!-- Using a short, pleasant birthday tune -->
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3" type="audio/mpeg">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.wav" type="audio/wav">
+    </audio>
+    
+    <div class="container">
+        <div class="premium-header">
+            <h1 class="burgundy-title">Happy Birthday Swarno</h1>
+            <p class="burgundy-subtitle">My Eternal Love ❤️</p>
+        </div>
+        
+        <div class="reveal-btn-container">
+            <button class="premium-btn" id="revealBtn">
+                ❤️ Unveil My Heart ❤️
+            </button>
+        </div>
+        
+        <!-- Photo Gallery with Your Custom Text -->
+        <div class="photo-gallery" id="photoGallery">
+            <!-- Photo 1: 720x1260 - Vertical -->
+            <div class="photo-frame" data-photo="1">
+                <div class="photo-container">
+                    <img src="1.jpg" alt="My Beautiful Swarno">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">The elegant loving smile I fell in love with.</div>
+                    
+                    <div class="poem-quote">"Your eyes are the stars that guide me home,<br>Your smile, the dawn that ends my darkest night."</div>
+                    <div class="quote-author">- Rumi</div>
+                </div>
+            </div>
+            
+            <!-- Photo 2: 720x1280 - Vertical -->
+            <div class="photo-frame" data-photo="2">
+                <div class="photo-container">
+                    <img src="2.jpg" alt="Our Special Moment">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">Cutest eyes on cutest face and cutest smile.</div>
+                    
+                    <div class="poem-quote">"In your arms, I found my sanctuary,<br>In your love, my eternity."</div>
+                    <div class="quote-author">- Pablo Neruda</div>
+                </div>
+            </div>
+            
+            <!-- Photo 3: 720x1280 - Vertical -->
+            <div class="photo-frame" data-photo="3">
+                <div class="photo-container">
+                    <img src="3.jpg" alt="Cherished Memory">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">My khorgosh looks good in every pose.</div>
+                    
+                    <div class="poem-quote">"Two souls with but a single thought,<br>Two hearts that beat as one."</div>
+                    <div class="quote-author">- John Keats</div>
+                </div>
+            </div>
+            
+            <!-- Photo 4: 720x1280 - Vertical -->
+            <div class="photo-frame" data-photo="4">
+                <div class="photo-container">
+                    <img src="4.jpg" alt="Beautiful Memories">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">Cutu baccha just ekta.</div>
+                    
+                    <div class="poem-quote">"Love is not about how many days, months, or years,<br>But how much you love each and every moment."</div>
+                    <div class="quote-author">- Leo Buscaglia</div>
+                </div>
+            </div>
+            
+            <!-- Photo 5: 720x1280 - Vertical -->
+            <div class="photo-frame" data-photo="5">
+                <div class="photo-container">
+                    <img src="5.jpg" alt="Love and Laughter">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">Your goofiness makes me love you even more my goofball.</div>
+                    
+                    <div class="poem-quote">"Your laughter is the melody<br>That dances through my soul."</div>
+                    <div class="quote-author">- William Shakespeare</div>
+                </div>
+            </div>
+            
+            <!-- Photo 6: 576x955 - Vertical (Updated dimensions) -->
+            <div class="photo-frame" data-photo="6">
+                <div class="photo-container">
+                    <img src="6.jpg" alt="Special Moments">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">My cute bandariya as cute as the cats.</div>
+                    
+                    <div class="poem-quote">"I have found the one whom my soul loves."</div>
+                    <div class="quote-author">- Song of Solomon 3:4</div>
+                </div>
+            </div>
+            
+            <!-- Photo 7: 764x764 - Square -->
+            <div class="photo-frame" data-photo="7">
+                <div class="photo-container">
+                    <img src="7.jpg" alt="Square Moment">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">Our first pujo together and many more to come.</div>
+                    
+                    <div class="poem-quote">"You are my sun, my moon, and all my stars."</div>
+                    <div class="quote-author">- E.E. Cummings</div>
+                </div>
+            </div>
+            
+            <!-- Photo 8: 720x1280 - Vertical -->
+            <div class="photo-frame" data-photo="8">
+                <div class="photo-container">
+                    <img src="8.jpg" alt="Last Beautiful Memory">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">Your hug feels like a soft touch of your soul, makes me crave you more.</div>
+                    
+                    <div class="poem-quote">"Grow old with me, the best is yet to be."</div>
+                    <div class="quote-author">- Robert Browning</div>
+                </div>
+            </div>
+            
+            <!-- Photo 9: 1160x653 - Wide -->
+            <div class="photo-frame" data-photo="9">
+                <div class="photo-container">
+                    <img src="9.jpg" alt="Our Journey Together">
+                </div>
+                <div class="custom-text-area">
+                    <div class="custom-text">When I kiss you, I feel like I can do that for the rest of my life, I just love you so much.</div>
+                    
+                    <div class="poem-quote">"And in the end, the love you take<br>Is equal to the love you make."</div>
+                    <div class="quote-author">- The Beatles</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Love Message Section - Now Centered -->
+        <div class="love-message" id="loveMessage">
+            <h2 class="message-title">To My Dearest Swarno <span class="burgundy-heart">❤️</span></h2>
+            <div class="message-text">
+                <p>Many happy returns of the beautiful day my love.</p>
+                
+                <p>Stay with me always and forever, love me like you do.</p>
+                
+                <p>Today, as we celebrate your birth, I celebrate the extraordinary gift that is you. May this year bring you closer to your dreams than ever before.</p>
+                
+                <p>Thank you for supporting me daily and being there for me when i need you the most.</p>
+                
+                <p>Happy Birthday, my love. Today and always, my love for you is and always will be eternal.</p>
+                
+                <p>With all my heart, </p>
+                <p>Yours Rik</p>
+            </div>
+        </div>
+        
+        <!-- Rik Signature Section -->
+        <div class="rik-signature-section" id="rikSignature">
+            <h2 class="rik-title">With All My Love</h2>
+            <div class="rik-poem">
+                In the gallery of my heart,<br>
+                Your portrait hangs in golden light.<br>
+                Each memory, a work of art,<br>
+                That brightens even the darkest night.
+            </div>
+            
+            <div class="rik-poem">
+                Your laughter is my favorite song,<br>
+                Your smile, my morning sun.<br>
+                With you is where I truly belong,<br>
+                My beautiful, precious one.
+            </div>
+            
+            <div class="rik-hearts">❤️ ❤️ ❤️ ❤️ ❤️</div>
+            
+            <div class="rik-name">Yours Rik</div>
+            
+            <div class="rik-hearts">❤️ ❤️ ❤️ ❤️ ❤️</div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="premium-footer" id="premiumFooter">
+            <p class="footer-text">Made with eternal love and burgundy roses</p>
+            <p class="footer-text">For Swarno, on her special day</p>
+            <p class="footer-text">© 2025 A Birthday Gift from the Heart</p>
+        </div>
+    </div>
+
+    <script>
+        // Create floating burgundy elements
+        function createFloatingBurgundy() {
+            const floatingContainer = document.getElementById('floatingElements');
+            const elementCount = 20;
+            const symbols = ['❤️', '♥', '♡', '❣', '💖', '💗', '💓', '💞', '💕', '🧡'];
+            
+            for (let i = 0; i < elementCount; i++) {
+                const element = document.createElement('div');
+                element.classList.add('floating-burgundy');
+                element.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+                
+                // Random properties
+                const left = Math.random() * 100;
+                const size = Math.random() * 20 + 20;
+                const duration = Math.random() * 15 + 10;
+                const delay = Math.random() * 8;
+                const opacity = Math.random() * 0.5 + 0.3;
+                
+                element.style.left = `${left}vw`;
+                element.style.fontSize = `${size}px`;
+                element.style.animationDuration = `${duration}s`;
+                element.style.animationDelay = `${delay}s`;
+                element.style.opacity = opacity;
+                
+                // Vary the burgundy color slightly
+                const redVariation = Math.floor(Math.random() * 40);
+                element.style.color = `rgb(${128 + redVariation}, 0, ${32 + redVariation})`;
+                
+                floatingContainer.appendChild(element);
+            }
+        }
+        
+        // Play Happy Birthday Song
+        function playHappyBirthdaySong() {
+            const audio = document.getElementById('birthdayAudio');
+            
+            // Set volume to a pleasant level (not too loud)
+            audio.volume = 0.3;
+            
+            // Try to play the online audio first
+            audio.play().then(() => {
+                console.log("Happy Birthday song is playing!");
+                
+                // Stop after 10 seconds (short tune)
+                setTimeout(() => {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }, 10000);
+                
+            }).catch(error => {
+                console.log("Online audio play failed, using fallback tune:", error);
+                // Fallback: create a simple short birthday tune
+                playShortBirthdayTune();
+            });
+        }
+        
+        // Play short birthday tune using Web Audio API
+        function playShortBirthdayTune() {
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                
+                // Short version of "Happy Birthday" - first line only
+                const notes = [
+                    { freq: 523.25, duration: 0.3 }, // C5
+                    { freq: 523.25, duration: 0.3 }, // C5
+                    { freq: 587.33, duration: 0.6 }, // D5
+                    { freq: 523.25, duration: 0.6 }, // C5
+                    { freq: 698.46, duration: 0.6 }, // F5
+                    { freq: 659.25, duration: 1.2 }, // E5
+                ];
+                
+                let currentTime = audioContext.currentTime;
+                
+                // Play each note
+                notes.forEach((note, index) => {
+                    const oscillator = audioContext.createOscillator();
+                    const gainNode = audioContext.createGain();
+                    
+                    oscillator.connect(gainNode);
+                    gainNode.connect(audioContext.destination);
+                    
+                    oscillator.frequency.setValueAtTime(note.freq, currentTime);
+                    
+                    gainNode.gain.setValueAtTime(0, currentTime);
+                    gainNode.gain.linearRampToValueAtTime(0.08, currentTime + 0.05);
+                    gainNode.gain.exponentialRampToValueAtTime(0.01, currentTime + note.duration);
+                    
+                    oscillator.start(currentTime);
+                    oscillator.stop(currentTime + note.duration);
+                    
+                    currentTime += note.duration + 0.05;
+                });
+                
+            } catch (error) {
+                console.log("Web Audio API not supported - continuing without sound");
+            }
+        }
+        
+        // Reveal all sections when button is clicked
+        function setupRevealButton() {
+            const revealBtn = document.getElementById('revealBtn');
+            const photoGallery = document.getElementById('photoGallery');
+            const loveMessage = document.getElementById('loveMessage');
+            const rikSignature = document.getElementById('rikSignature');
+            const premiumFooter = document.getElementById('premiumFooter');
+            
+            let revealed = false;
+            
+            revealBtn.addEventListener('click', function() {
+                if (!revealed) {
+                    // Play short Happy Birthday tune
+                    playHappyBirthdaySong();
+                    
+                    // Reveal all sections with staggered timing
+                    photoGallery.classList.add('revealed');
+                    
+                    setTimeout(() => {
+                        loveMessage.classList.add('revealed');
+                    }, 300);
+                    
+                    setTimeout(() => {
+                        rikSignature.classList.add('revealed');
+                    }, 600);
+                    
+                    setTimeout(() => {
+                        premiumFooter.classList.add('revealed');
+                    }, 900);
+                    
+                    // Change button text and style
+                    revealBtn.innerHTML = '❤️ Happy Birthday My Love! ❤️';
+                    revealBtn.style.background = 'linear-gradient(145deg, #d4a76a, #800020, #d4a76a)';
+                    revealBtn.style.transform = 'scale(1.05)';
+                    revealBtn.style.boxShadow = '0 25px 50px rgba(128, 0, 32, 0.8)';
+                    
+                    // Add burgundy particle effect
+                    createBurgundyParticles();
+                    
+                    revealed = true;
+                }
+            });
+        }
+        
+        // Create burgundy particle celebration
+        function createBurgundyParticles() {
+            const particlesContainer = document.createElement('div');
+            particlesContainer.style.position = 'fixed';
+            particlesContainer.style.top = '0';
+            particlesContainer.style.left = '0';
+            particlesContainer.style.width = '100%';
+            particlesContainer.style.height = '100%';
+            particlesContainer.style.pointerEvents = 'none';
+            particlesContainer.style.zIndex = '9998';
+            
+            document.body.appendChild(particlesContainer);
+            
+            const particleCount = 80;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.innerHTML = '❤️';
+                particle.style.position = 'absolute';
+                particle.style.fontSize = `${Math.random() * 25 + 15}px`;
+                particle.style.left = `${Math.random() * 100}vw`;
+                particle.style.color = `rgb(${128 + Math.floor(Math.random() * 40)}, 0, ${32 + Math.floor(Math.random() * 40)})`;
+                particle.style.opacity = '0';
+                particle.style.textShadow = '0 0 20px rgba(128, 0, 32, 0.8)';
+                
+                particlesContainer.appendChild(particle);
+                
+                // Animate particles
+                const animation = particle.animate([
+                    { 
+                        transform: 'translateY(0) rotate(0deg) scale(0.5)',
+                        opacity: 0
+                    },
+                    { 
+                        transform: `translateY(${Math.random() * 100 + 50}vh) rotate(${Math.random() * 720}deg) scale(${Math.random() + 0.8})`,
+                        opacity: 0.9
+                    },
+                    { 
+                        transform: `translateY(${Math.random() * 100 + 150}vh) rotate(${Math.random() * 720}deg) scale(0.3)`,
+                        opacity: 0
+                    }
+                ], {
+                    duration: Math.random() * 4000 + 2000,
+                    delay: Math.random() * 1000,
+                    easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)'
+                });
+                
+                // Remove particle after animation
+                animation.onfinish = () => {
+                    particle.remove();
+                };
+            }
+            
+            // Remove container after animation
+            setTimeout(() => {
+                particlesContainer.remove();
+            }, 6000);
+        }
+        
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            createFloatingBurgundy();
+            setupRevealButton();
+            
+            // Instructions
+            console.log("🎂 Birthday Website for Swarno 🎂");
+            console.log("INSTRUCTIONS:");
+            console.log("1. Make sure your photos are named 1.jpg, 2.jpg, etc. in the same folder");
+            console.log("2. Photo 6 should be 576x955 pixels");
+            console.log("3. Click the '❤️ Unveil My Heart ❤️' button to reveal everything");
+            console.log("4. A short Happy Birthday tune will play when the button is clicked");
+            console.log("5. All sections are properly centered for the best viewing experience");
+        });
+    </script>
+</body>
+</html>
